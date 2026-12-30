@@ -1,0 +1,9 @@
+Pair                                       Ratio  Result
+Light: body text on background             17.17  PASS (needs 4.5:1)
+Light: muted text on background             6.05  PASS (needs 4.5:1)
+Light: body text on surface                15.93  PASS (needs 4.5:1)
+Light: button label on primary              6.61  PASS (needs 4.5:1)
+Dark: body text on background              15.13  PASS (needs 4.5:1)
+Dark: muted text on background              8.35  PASS (needs 4.5:1)
+Dark: body text on surface                 13.16  PASS (needs 4.5:1)
+Dark: button label on primary               5.40  PASS (needs 4.5:1)

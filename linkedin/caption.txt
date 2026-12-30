@@ -1,0 +1,15 @@
+Day 20 of my Full Stack Mobile App Development course: dark and light themes.
+
+Many people use dark mode at night, so an app should look good in both. This week I put all my colours in one file, built a light and a dark theme from them, and saved the user's choice so it stays after a restart.
+
+I also checked the contrast of every text and button pair against the WCAG 4.5:1 target. All eight text and button pairs passed, with the lowest at 5.4:1 for the dark button.
+
+What I learned:
+- Keep colours in one place
+- Dark mode needs its own colour choices, not just inverted ones, so check each pair
+- Check contrast with numbers, not by eye
+- Read the saved setting before the first screen appears
+
+Code and README: [link to your GitHub folder]
+
+#Flutter #DarkMode #Accessibility #LearningInPublic #trainingtrains
